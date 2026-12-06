@@ -20,7 +20,7 @@ Key objectives:
 
 Two CSV files are provided:
 
-### 1. `train_1.csv`
+### 1. `train_1_only 9k_rows.csv`
 - Contains historical daily Wikipedia page views.
 - Each row represents a Wikipedia article.
 - Each column represents a date, with values indicating daily visits.
