@@ -48,8 +48,7 @@ Two CSV files are provided:
 
 6. **Model Optimization:** Experiment with different parameter combinations and compare model performance.
 
-7. **Evaluation:** Evaluate forecasts using Mean Absolute Percentage Error (MAPE). Previous batches achieved approximately 4–8% MAPE.
+7. **Evaluation:** Evaluate forecasts using Mean Absolute Percentage Error (MAPE).
 
-8. **Forecasting Pipeline:** Develop reusable functions to preprocess, train, forecast, and evaluate multiple time series.
 
 
